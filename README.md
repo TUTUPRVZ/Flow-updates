@@ -2,7 +2,7 @@
 
 Единый лаунчер инженерных программ Flow: установка, запуск и обновления в одном окне.
 
-[Скачать Flow Лаунчер 0.2.19](https://github.com/TUTUPRVZ/Flow-updates/releases/download/launcher-v0.2.19/FlowLauncherSetup-0.2.19.exe) · [Что нового](https://github.com/TUTUPRVZ/Flow-updates/releases/tag/launcher-v0.2.19)
+[Скачать Flow Лаунчер 0.2.20](https://github.com/TUTUPRVZ/Flow-updates/releases/download/launcher-v0.2.20/FlowLauncherSetup-0.2.20.exe) · [Что нового](https://github.com/TUTUPRVZ/Flow-updates/releases/tag/launcher-v0.2.20)
 
 В каталоге доступны:
 
@@ -16,3 +16,5 @@
 Установщик без цифровой подписи. Обновление лаунчера необязательное.
 
 Этот репозиторий содержит публичные установщики и метаданные доставки Flow. Исходники приложений здесь не размещаются.
+
+В 0.2.20 улучшены список программ и читаемость названий. Светлая и тёмная темы переключаются сразу кнопкой солнца или луны в верхней панели; выбор сохраняется.
