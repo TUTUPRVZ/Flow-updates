@@ -1,9 +1,9 @@
 {
-  "product_id": "flow-launcher",
-  "channel": "stable",
-  "version": "0.2.21",
-  "url": "https://github.com/TUTUPRVZ/Flow-updates/releases/download/launcher-v0.2.21/FlowLauncherSetup-0.2.21.exe",
-  "notes_url": "https://github.com/TUTUPRVZ/Flow-updates/releases/tag/launcher-v0.2.21",
-  "sha256": "f6cd9b8566858077633f95a6c53ba992a4a5cc6ab194774e6759635555630b07",
-  "size_bytes": 5239816
+    "product_id":  "flow-launcher",
+    "channel":  "stable",
+    "version":  "0.2.22",
+    "url":  "https://github.com/TUTUPRVZ/Flow-updates/releases/download/launcher-v0.2.22/FlowLauncherSetup-0.2.22.exe",
+    "sha256":  "d4d82365223808d1097107d9540eb19bb0a406c5b5417f7fccfe7714149f5bc6",
+    "size_bytes":  5244929,
+    "notes_url":  "https://github.com/TUTUPRVZ/Flow-updates/releases/tag/launcher-v0.2.22"
 }
